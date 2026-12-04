@@ -1,3 +1,29 @@
+/*
+ * Content-Security-Policy. The other security headers (HSTS, X-Frame-Options,
+ * Referrer-Policy, ...) are set by a Cloudflare response-header rule; this one
+ * lives here so changes to it get reviewed in a PR.
+ * - Inline scripts stay allowed: Next streams page data in inline scripts and
+ *   the GA4 tag starts with one. Nonces would make every page render on request.
+ * - Google Analytics 4 (googletagmanager.com, google-analytics.com) and
+ *   Cloudflare Web Analytics, whose beacon Cloudflare injects at the edge.
+ * - challenges.cloudflare.com is Turnstile, for the contact form once it's on.
+ * Production builds only: `next dev` needs eval and its own websocket.
+ */
+const CONTENT_SECURITY_POLICY = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://challenges.cloudflare.com",
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com",
+  "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
+  "frame-src https://challenges.cloudflare.com",
+  "frame-ancestors 'self'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+  "upgrade-insecure-requests",
+].join("; ");
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -5,6 +31,15 @@ const nextConfig = {
   // so the built-in optimizer is unnecessary.
   images: {
     unoptimized: true,
+  },
+  async headers() {
+    if (process.env.NODE_ENV !== "production") return [];
+    return [
+      {
+        source: "/(.*)",
+        headers: [{ key: "Content-Security-Policy", value: CONTENT_SECURITY_POLICY }],
+      },
+    ];
   },
 };
 

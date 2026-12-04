@@ -20,15 +20,16 @@ binding = "ASSETS"
 #   form itself only shows when NEXT_PUBLIC_CONTACT_FORM_ENABLED is "true", a
 #   build variable in Workers Builds (Settings → Builds), like the Turnstile
 #   site key: NEXT_PUBLIC_ values are fixed at build time, not read from here.
-# - RESEND_FROM: the verified sender for lead notifications.
+# - RESEND_FROM: the sender for lead notifications, on send.wameir.com (the
+#   domain verified in Resend; the root wameir.com is not).
 [vars]
 CONTACT_FORM_ENABLED = "true"
-RESEND_FROM = "Wameir Site <notifications@wameir.com>"
+RESEND_FROM = "Wameir Site <notifications@send.wameir.com>"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""
 
 # Preview branches (Workers Builds runs `wrangler preview`) need their own vars.
 # The form API stays off there, so previews never store or email a lead.
 [previews.vars]
 CONTACT_FORM_ENABLED = "false"
-RESEND_FROM = "Wameir Site <notifications@wameir.com>"
+RESEND_FROM = "Wameir Site <notifications@send.wameir.com>"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""

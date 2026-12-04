@@ -4,7 +4,7 @@
 
 DATABASE_URL="postgresql://user:password@host/dbname?sslmode=require"
 RESEND_API_KEY="re_xxxxxxxxxxxxxxxxxxxxxxxx"
-RESEND_FROM="Wameir Site <notifications@wameir.com>"
+RESEND_FROM="Wameir Site <notifications@send.wameir.com>"
 LEADS_NOTIFY_TO="leadership@wameir.com"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY="0x0000000000000000000000"
 TURNSTILE_SECRET_KEY="0x0000000000000000000000000000000000000000"

@@ -35,7 +35,6 @@ export default function Picture({
     <picture className={className}>
       <source type="image/avif" srcSet={srcset("avif")} sizes={sizes} />
       <source type="image/webp" srcSet={srcset("webp")} sizes={sizes} />
-      {/* eslint-disable-next-line @next/next/no-img-element -- pre-graded assets, optimizer disabled */}
       <img
         src={`${base}-${widths[0]}.webp`}
         alt={alt}

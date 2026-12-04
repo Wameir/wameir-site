@@ -94,7 +94,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 40 }}>
-            <Link className="btn btn--line-ink" href="/selling">
+            <Link className="btn btn--line-ink" href="/selling" data-cta="why-founders" data-cta-location="home">
               Why founders choose Wameir
             </Link>
           </div>
@@ -178,7 +178,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 40 }}>
-            <Link className="btn btn--line-ink" href="/team">
+            <Link className="btn btn--line-ink" href="/team" data-cta="meet-team" data-cta-location="home">
               Meet the team
             </Link>
           </div>

@@ -18,13 +18,15 @@ export default function DualCTA({
       className={className}
       style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}
     >
-      <Button href="/selling#how-it-works" variant="gold" arrow>
+      <Button href="/selling#how-it-works" variant="gold" arrow cta="how-sale-works" ctaLocation="hero">
         See how a sale works
       </Button>
       <Button
         href="/working-toward"
         variant={onDark ? "line-light" : "line-ink"}
         arrow
+        cta="residents"
+        ctaLocation="hero"
       >
         What we&apos;re building for residents
       </Button>

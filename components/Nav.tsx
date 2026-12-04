@@ -75,7 +75,7 @@ export default function Nav() {
               beside it; a second button with a near-identical label went to a
               different page. */}
           <div className="nav__cta">
-            <Link className="btn btn--gold" href="/selling">
+            <Link className="btn btn--gold" href="/selling" data-cta="sell" data-cta-location="nav">
               Sell your company
             </Link>
           </div>

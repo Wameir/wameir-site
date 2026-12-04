@@ -542,6 +542,11 @@ main p { max-width: var(--measure); }
 .split__body strong { font-weight: 600; color: var(--navy); }
 .on-navy .split__body strong { color: #fff; }
 
+/* ---- Long-form legal copy (/privacy) ---- */
+.legal h2 { font-size: 1.5rem; font-weight: 500; color: var(--navy); margin: 40px 0 14px; max-width: var(--measure); }
+.legal ul { font-size: 1.125rem; margin: 0 0 20px 1.25em; max-width: var(--measure); display: grid; gap: 6px; }
+.legal a { color: var(--gold-deep); overflow-wrap: anywhere; }
+
 /* ---- Resident/board track: icon rows (§5.1, icons replace 01–06) ---- */
 .track__header {
   display: grid;

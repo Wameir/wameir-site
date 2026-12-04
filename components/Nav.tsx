@@ -28,10 +28,13 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close the mobile menu on route change.
-  useEffect(() => {
+  // Close the mobile menu on route change. Adjusted during render rather than
+  // in an effect, so the closed menu paints with the new page.
+  const [menuPath, setMenuPath] = useState(pathname);
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
     setOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <nav className={`nav${scrolled ? " nav--scrolled" : ""}`} data-open={open}>
@@ -75,7 +78,7 @@ export default function Nav() {
               beside it; a second button with a near-identical label went to a
               different page. */}
           <div className="nav__cta">
-            <Link className="btn btn--gold" href="/selling">
+            <Link className="btn btn--gold" href="/selling" data-cta="sell" data-cta-location="nav">
               Sell your company
             </Link>
           </div>

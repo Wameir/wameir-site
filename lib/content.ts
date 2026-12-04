@@ -8,7 +8,7 @@
 export const DISCLAIMER =
   "Wameir is early-stage. The resident benefits described here are goals we're working toward, not services running today.";
 
-export const CONTACT_EMAIL = "hello@wameir.com";
+export const CONTACT_EMAIL = "leadership@wameir.com";
 export const LOCATION = "Greater Houston, Texas";
 
 /*

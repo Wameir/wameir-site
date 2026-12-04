@@ -11,7 +11,7 @@ const RESEND_ENDPOINT = "https://api.resend.com/emails";
 export async function sendLeadNotification(lead: Lead): Promise<void> {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.RESEND_FROM;
-  const to = process.env.LEADS_NOTIFY_TO || "hello@wameir.com";
+  const to = process.env.LEADS_NOTIFY_TO || "leadership@wameir.com";
   if (!apiKey || !from) throw new Error("Email is not configured");
 
   const label = {

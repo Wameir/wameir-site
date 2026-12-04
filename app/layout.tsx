@@ -6,7 +6,14 @@ import MotionObserver from "@/components/MotionObserver";
 import JsonLd from "@/components/JsonLd";
 import { CONTACT_EMAIL, LOCATION } from "@/lib/content";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import AnalyticsEvents from "@/components/AnalyticsEvents";
 import "./globals.css";
+
+// GA4 loads only in production builds with NEXT_PUBLIC_GA_ID set (inlined at
+// build time), so `next dev` and builds without the ID send nothing.
+const GA_ID =
+  process.env.NODE_ENV === "production" ? process.env.NEXT_PUBLIC_GA_ID : undefined;
 
 // Fonts self-hosted at build time via next/font (§3/§8 — no runtime CDN, automatic
 // font-display: swap, no layout-shift). Exposed as CSS variables consumed in globals.css.
@@ -90,12 +97,16 @@ export default function RootLayout({
         <Footer />
         <MotionObserver />
         <JsonLd data={ORGANIZATION} />
+        {GA_ID && (
+          <>
+            <GoogleAnalytics gaId={GA_ID} />
+            <AnalyticsEvents />
+          </>
+        )}
         {/*
-          Analytics (§12): privacy-friendly Cloudflare Web Analytics — no cookies,
-          no PII. Enable by adding the beacon token from the Cloudflare dashboard.
-          TODO(§12): set data-cf-beacon token, then uncomment.
-          <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-            data-cf-beacon='{"token":"REPLACE_WITH_TOKEN"}'></script>
+          Cloudflare Web Analytics (§12) is on via the dashboard's automatic
+          setup, which injects the beacon at the edge. Don't add it here too, or
+          every visit counts twice.
         */}
       </body>
     </html>

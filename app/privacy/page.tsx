@@ -13,10 +13,10 @@ export const metadata: Metadata = pageMetadata({
 
 /*
  * INTERNAL: the contact FORM stays gated (CONTACT_FORM_ENABLED) separately from
- * this page; flip it only once this notice is confirmed final. Set the
- * effective date below on the day the notice goes live. Not legal advice.
+ * this page; flip it only once this notice is confirmed final. Update the
+ * effective date below whenever the notice changes. Not legal advice.
  */
-const EFFECTIVE_DATE = "[date it goes live]";
+const EFFECTIVE_DATE = "December 4, 2026";
 
 const GOOGLE_PARTNER_SITES = "https://policies.google.com/technologies/partner-sites";
 const GA_OPT_OUT = "https://tools.google.com/dlpage/gaoptout";

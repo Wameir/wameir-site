@@ -104,11 +104,9 @@ export default function RootLayout({
           </>
         )}
         {/*
-          Analytics (§12): privacy-friendly Cloudflare Web Analytics — no cookies,
-          no PII. Enable by adding the beacon token from the Cloudflare dashboard.
-          TODO(§12): set data-cf-beacon token, then uncomment.
-          <script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-            data-cf-beacon='{"token":"REPLACE_WITH_TOKEN"}'></script>
+          Cloudflare Web Analytics (§12) is on via the dashboard's automatic
+          setup, which injects the beacon at the edge. Don't add it here too, or
+          every visit counts twice.
         */}
       </body>
     </html>

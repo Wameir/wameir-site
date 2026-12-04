@@ -5,6 +5,7 @@ import LoopGrid, { type LoopStep } from "@/components/LoopGrid";
 import LimitsBand from "@/components/LimitsBand";
 import ContactSection from "@/components/ContactSection";
 import MoreGoals from "@/components/MoreGoals";
+import CostNote from "@/components/CostNote";
 import Icon, { type IconName } from "@/components/Icon";
 import HouseSectionDiagram from "@/components/diagrams/HouseSectionDiagram";
 import { WeirWatermark } from "@/components/WeirLattice";
@@ -13,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/home-monitoring",
   title: "Home Monitoring",
   description:
-    "Home monitoring for the whole community: a home that keeps its own records, watches its own vital signs, and helps you act before small problems become big ones. A goal Wameir is working toward, not a service running today.",
+    "Home monitoring for participating properties: a home that keeps its own records, watches its own vital signs, and helps you act before small problems become big ones. A goal Wameir is working toward, not a service running today.",
 });
 
 const STEPS: LoopStep[] = [
@@ -73,7 +74,7 @@ export default function HomeMonitoringPage() {
           <span className="eyebrow eyebrow-gold-light">Money back in your pocket</span>
           <h1 className="font-display">
             Home monitoring,{" "}
-            <span className="accent-italic">done for the whole community.</span>
+            <span className="accent-italic">done for participating properties.</span>
           </h1>
           <p className="lede">
             Owning a home means inheriting a complex machine with no manual: systems you
@@ -140,6 +141,12 @@ export default function HomeMonitoringPage() {
       </LimitsBand>
 
       <MoreGoals current="/home-monitoring" />
+
+      <CostNote>
+        Sensors and monitoring are optional for every home. Pricing has not been set
+        and will be presented to your board, including any fee to Wameir, before
+        launch.
+      </CostNote>
 
       <ContactSection
         source="/home-monitoring"

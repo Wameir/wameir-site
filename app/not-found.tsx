@@ -25,7 +25,7 @@ export default function NotFound() {
           <Link className="btn btn--gold" href="/" data-cta="home">
             Back home
           </Link>
-          <Link className="btn btn--line-light" href="/selling" data-cta="sell">
+          <Link className="btn btn--line-light" href="/owners" data-cta="sell">
             Thinking about selling?
           </Link>
           <Link className="btn btn--line-light" href="/#contact" data-cta="contact">

@@ -50,8 +50,8 @@ export default function Home() {
             <span className="accent-italic">with integrity.</span>
           </h1>
           <p className="hero__sub font-display hero-reveal hero-reveal--3">
-            We acquire HOA management companies in Greater Houston using our own
-            capital, and we manage them directly.
+            We acquire HOA management companies in Greater Houston, and we will
+            manage them directly.
           </p>
           <div className="hero__actions hero-reveal hero-reveal--4">
             <DualCTA onDark />
@@ -72,13 +72,11 @@ export default function Home() {
               talk.
             </p>
           </div>
-          {/* These three tiles used to land on /selling's "What you can count
-              on" band, which repeated them verbatim. That band is gone (D-9);
-              the five-stage process is what actually answers them, so that is
-              where they point. */}
+          {/* The five-stage process on /owners is what answers these three
+              tiles, so that is where they point. */}
           <div className="tile-grid">
             {SELLER_POINTS.map((t) => (
-              <Link className="tile" href="/selling#how-it-works" key={t.heading}>
+              <Link className="tile" href="/owners#how-it-works" key={t.heading}>
                 <Picture
                   base={t.base}
                   widths={[800, 1200]}
@@ -97,7 +95,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 40 }}>
-            <Link className="btn btn--line-ink" href="/selling" data-cta="why-founders" data-cta-location="home">
+            <Link className="btn btn--line-ink" href="/owners" data-cta="why-founders" data-cta-location="home">
               Why founders choose Wameir
             </Link>
           </div>
@@ -151,7 +149,7 @@ export default function Home() {
       <Section bg="cream">
         <div className="wrap">
           <div className="split">
-            {/* The same .kicker slot is an <h2> on /selling and /approach.
+            {/* The same .kicker slot is an <h2> on /owners and /approach.
                 Here it was a <p>, which left the three member names below
                 hanging under the seller band's heading instead of their own. */}
             <div className="split__label">
@@ -188,7 +186,7 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* ---- Communities teaser (paper): all seven goals as the compact index,
+      {/* ---- Communities teaser (paper): every goal as the compact index,
           one disclaimer. Replaces three large cards, which hid the five goals a
           board asks about first. The three goals with a page of their own link
           straight to it; the reasoning for the rest lives on /working-toward. ---- */}
@@ -220,7 +218,7 @@ export default function Home() {
 
           <GoalIndex variant="home" />
           <Link className="teaser__link teaser__link--after" href="/working-toward">
-            See all seven goals <Arrow />
+            View All Goals <Arrow />
           </Link>
         </div>
       </Section>

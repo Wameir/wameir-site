@@ -32,6 +32,16 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // /selling became /owners (Dec 2026). The #how-it-works anchor survives the
+  // redirect because /owners keeps that section id. /letter is the short link
+  // printed on outreach letters; the src tag lets GA4 count those visits and
+  // carries no personal data.
+  async redirects() {
+    return [
+      { source: "/selling", destination: "/owners", statusCode: 301 },
+      { source: "/letter", destination: "/owners?src=letter", statusCode: 302 },
+    ];
+  },
   async headers() {
     if (process.env.NODE_ENV !== "production") return [];
     return [

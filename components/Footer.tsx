@@ -16,14 +16,14 @@ import { GROUPS } from "@/lib/goals";
  * its goal, read from lib/goals so a new goal page appears here automatically.
  */
 const FOUNDER_LINKS = [
-  { href: "/selling", label: "Selling" },
+  { href: "/owners", label: "For owners" },
   { href: "/approach", label: "Approach" },
   { href: "/team", label: "Team" },
   { href: "/faq", label: "FAQ" },
 ];
 
 const COMMUNITY_LINKS = [
-  { href: "/working-toward", label: "All seven goals" },
+  { href: "/working-toward", label: "All Goals" },
   ...GROUPS.flatMap((group) =>
     group.goals.flatMap((g) => (g.link ? [{ href: g.link.href, label: g.title }] : [])),
   ),

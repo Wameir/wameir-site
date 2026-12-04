@@ -1,7 +1,7 @@
 import Section from "./Section";
 import ContactForm, { type Audience } from "./ContactForm";
 import Button from "./Button";
-import { CONTACT_EMAIL } from "@/lib/content";
+import { CONTACT_EMAIL, schedulingHref } from "@/lib/content";
 
 // Build-time flag: show the real form only once it's enabled (privacy notice live).
 // Until then we show a clean "email us" CTA instead of a form that can't submit.
@@ -46,23 +46,27 @@ export default function ContactSection({
             </h2>
             <p>{intro}</p>
             <div className="invite__actions">
+              {/* The call (Microsoft Bookings, new tab) leads; email is the
+                  quieter second option for anyone who'd rather write. */}
               <Button
-                href={`mailto:${CONTACT_EMAIL}?subject=Wameir%20inquiry`}
+                href={schedulingHref()}
                 variant="gold"
                 arrow
+                target="_blank"
+                rel="noopener noreferrer"
+                cta="book-call"
+                ctaLocation="contact"
+              >
+                Schedule a Confidential Call
+              </Button>
+              <Button
+                href={`mailto:${CONTACT_EMAIL}?subject=Wameir%20inquiry`}
+                variant="line-light"
                 cta="email"
                 ctaLocation="contact"
               >
-                Email us
+                Email {CONTACT_EMAIL}
               </Button>
-              {/*
-                Second button goes here once a real scheduler exists: a
-                "Request a call" Button, variant="line-light", cta="book-call",
-                href={schedulingHref()} with a label from callLabel() (both in
-                lib/content, waiting on SCHEDULING_URL). Until then one button,
-                because two labels for the same mailto is one action wearing
-                two hats.
-              */}
             </div>
           </div>
           {FORM_ENABLED && <ContactForm defaultAudience={audience} source={source} />}

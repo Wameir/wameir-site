@@ -3,206 +3,86 @@
 The voice for all copy on wameir.com. Check new or edited copy against the
 [final checklist](#final-checklist) before it ships.
 
-## Brand voice overview
+## Brand voice
 
 | | |
 | --- | --- |
-| **Tone** | Confident, direct, and human |
-| **Perspective** | First-person plural ("we") for the company; second person ("you") when addressing readers |
-| **Energy** | Grounded, committed, forward-looking |
-| **Avoid** | AI-generated patterns, corporate jargon, hedging language, defensive phrasing |
+| **Tone** | Corporate and modern: the voice of a disciplined acquirer and operator |
+| **Register** | Precise M&A vocabulary (principals, firm, transaction, closing, deferred payment), in plain sentences |
+| **Length** | Brief enough for a phone: short paragraphs, one idea each, no filler |
+| **Perspective** | "We" for the company; "you" when addressing the reader |
+| **Avoid** | Slogans, hype, hedging, AI-sounding patterns, and anything that claims more than is true today |
 
-## Core principles
+## Non-negotiable rules
 
-### 1. Direct and confident language
+1. **No em dashes.** Use commas, periods, colons, or semicolons.
+2. **Serial comma** before the last item in any list of three or more: "teams,
+   technology, and operations".
+3. **"We" for the company.** Never refer to Wameir in the third person in body
+   copy, and never hide the subject ("an owner who stays…").
+4. **No comparisons** with funds, private equity, competitors, or other HOAs,
+   not even implied ("not a fund", "unlike other buyers", "no fixed-timeline
+   fund"). Say what Wameir does; never what others don't.
+5. **Goals are goals.** Resident services (tax appeals, home monitoring,
+   insurance) and the software are described as goals or as in development,
+   in the future tense ("we will", "systems in development will"), never as
+   running services.
+6. **No past-tense acquisition claims.** Wameir has not completed an acquisition.
+   Write "we acquire", "we will operate", "the firms we acquire", never "we
+   bought", "most owners remain", or "our standard with every owner" phrased as
+   a track record. Individual experience is stated for the person ("Mitch has
+   led acquisitions"), not for Wameir.
+7. **No promised results.** Never promise a tax reduction, an insurance
+   discount, or that monitoring prevents damage. State the commitment (filing
+   for every enrolled home, reducing risk) and the limit.
+8. **Optional services stay optional.** Resident services are for enrolled or
+   participating homes; pricing is presented to the board before launch.
 
-- Write with authority and clarity.
-- Use active voice and strong verbs.
-- Remove filler words and unnecessary qualifiers.
-- State commitments clearly, without hedging.
+## Writing it
 
-> **Good:** "We use our own capital to acquire companies."
->
-> **Bad:** "We are looking to potentially utilize our financial resources..."
+- Lead with the point. The first sentence of a paragraph carries the message.
+- Prefer the exact term: "firm" or "management company", "principals", "closing",
+  "deferred payment", "enrolled home".
+- Use active voice and concrete verbs. Cut qualifiers that add nothing.
+- Keep paragraphs to two or three sentences, and sentences under about 25 words.
+- Headings and buttons say what happens: "Schedule a 20-Minute Call",
+  "Submit an Inquiry", "View All Goals".
+- Buttons and card headings use title case; body copy uses sentence case.
+- Confidentiality is stated plainly where an owner decides whether to reach out.
 
-### 2. Human, conversational tone
+## Approved phrasing
 
-- Sound like a real person speaking, not an AI or a corporate document.
-- Use natural sentence rhythms with varied lengths.
-- Keep it professional but approachable.
-- Avoid overly formal or stiff phrasing.
-
-> **Good:** "We work hands-on with your team to preserve and grow your legacy."
->
-> **Bad:** "We facilitate collaborative partnerships to ensure sustainable growth trajectories."
-
-### 3. First-person plural ("we") consistency
-
-- Always use "we" when referring to the company.
-- Never hide behind third-person language like "an owner who stays" or "a founder who sells".
-- Make "we" the clear subject of statements about actions and commitments.
-
-> **Good:** "When we stay, we invest in what pays off slowly."
->
-> **Bad:** "An owner who stays is the one who lives with the results."
-
-### 4. Second-person engagement ("you")
-
-- Address readers directly as "you".
-- Focus on their experience, needs, and perspective.
-- Balance "we" statements with "you" engagement.
-
-> **Good:** "You get to relax and enjoy a job well done."
->
-> **Bad:** "Founders can expect to experience relief upon transition completion."
-
-## What to avoid
-
-### AI-style patterns
-
-- **No em dashes.** Use commas, periods, or colons instead.
-- **No hedging phrases**, such as:
-  - "We are writing this down because..."
-  - "We've tried to explain..."
-  - "We intend to..." (when unnecessary)
-  - "That's why we started..."
-- **No defensive language.** Don't justify or over-explain.
-- **No vague metaphors**, such as:
-  - "Earn that page"
-  - "Magic solutions"
-  - "Minding the store"
-
-### Punctuation
-
-- **Use the serial comma** before the last item in a list of three or more:
-  "our team, the quality of service, and reliable software", not "our team,
-  the quality of service and reliable software".
-
-### Structural issues
-
-- Avoid repetitive sentence patterns.
-- Don't use colon-lists for simple ideas ("the team, the service, the software").
-- No unnecessary subheaders when a single clear statement works.
-- Avoid circular or redundant explanations.
-
-### Clichés and overused phrases
-
-| Avoid | Instead |
+| Topic | Use |
 | --- | --- |
-| "Done right" | A specific value statement |
-| "Minding the store" | Say specifically what you mean |
-| "Magic solutions" | Describe the actual mechanism |
-| "We're not leaving" | "We build for the long term" |
+| Funding | "We invest proprietary capital alongside partner investment and bank financing." |
+| Holding period | "Our model is to hold the firms we acquire for the long term." |
+| Company name | "The firm's name is agreed with you before closing. Our default is to retain it, as it carries your reputation." |
+| Payment | "The majority at closing, with the balance paid over one to two years, so both parties are invested in a successful handover." |
+| Track record | "Has Wameir completed an acquisition? Not yet." Experience belongs to named people, not to Wameir. |
+| Software | "Systems in development will…", "The technology we are building." |
+| Tax appeals | "We will protest the assessment for every enrolled residence annually to ensure a fair tax bill." |
 
-## Tone by audience
+## Avoid
 
-### Founders and sellers
-
-- Respectful and serious about their legacy.
-- Clear about what they can expect.
-- Emphasize preservation of value and a smooth transition.
-- Phrases that fit:
-  - "Your legacy continues with stronger support"
-  - "Now you get to relax and enjoy a job well done"
-  - "Feel confident leaving your company in good hands"
-
-### Communities and boards
-
-- Focus on tangible benefits: saving money, saving time, a better experience.
-- Be specific about commitments.
-- Avoid vague promises; be honest about limitations.
-- Emphasize transparency and accountability.
-- Phrases that fit:
-  - "Every goal must save households money or time"
-  - "We are committed to delivering tangible value"
-  - "The reasoning behind a commitment matters just as much as the commitment itself"
-
-### General brand voice
-
-- Confident but not arrogant.
-- Honest about what we can and cannot control.
-- Forward-looking and committed to continuous improvement.
-- Grounded in action, not just words.
-
-## Sentence examples
-
-**Good**
-
-- "We use our own capital and funds from partners who know us well."
-- "Every goal on our list must save households money or time."
-- "We work hands-on with your team to preserve and grow your legacy."
-- "You get a prompt response every time we receive your inquiry."
-
-**Bad**
-
-- "We are writing this down anyway, because the reasoning behind a promise matters as much as the promise, and because we want to be held to it."
-- "An owner who stays is the one who lives with the results. So we spend on what pays off over years..."
-- "The hardest part of selling is not knowing how it goes. So here's the entire path in detail..."
-- "Technology that disappears. If you notice it, we've done it wrong."
-
-## Key phrases to use instead
-
-| Instead of | Use |
+| Avoid | Why |
 | --- | --- |
-| "We are writing this down because" | Start directly with the principle or statement |
-| "We intend to stay" | "We build for the long term" |
-| "We've tried to explain" | "We have provided clear reasoning" |
-| "An owner who stays invests..." | "When we stay, we invest..." |
-| "Technology that disappears" | "Technology that empowers" or "stays out of your way" |
-| "Done right" | "With integrity" or a specific value statement |
-| "We're not leaving" | "We build for the long term" |
-| "Handing over your name" | "Handing over your reputation" |
+| "We use our own money" alone | Incomplete: the financing plan includes partners and banks |
+| "Not backed by a fund", "unlike…" | A comparison, even if implied |
+| "Most owners remain…", "We bought it to run it" | Implies completed deals |
+| "It knows your rules", "Answered automatically" | Present tense for software that isn't running |
+| "For every home", "for the whole community" (services) | Implies participation isn't optional |
+| "Done right", "magic", "seamless" | Slogans; say the specific thing |
+| "We're writing this because…", "We've tried to…" | Hedging and preamble |
 
-## Paragraph structure
+## By audience
 
-1. Start with a clear, direct statement.
-2. Follow with supporting details that add value.
-3. End with a forward-looking or action-oriented sentence.
-
-Keep each paragraph focused on one idea, and use transitions that feel natural,
-not forced.
-
-> "We work hands-on with your team to preserve and grow your legacy for years to
-> come. Your company keeps its name, its people, and its community presence while
-> receiving the investment needed to become stronger over time. We bought it to
-> run it, so you can feel confident leaving your company in good hands."
-
-## Page-specific guidelines
-
-### Home
-
-- The hero statement should be clear about what Wameir does.
-- Avoid vague slogans; be specific about the value proposition.
-- Use "with integrity" instead of "done right".
-- Focus on action-oriented language.
-
-### Approach
-
-- Section titles should be clear and meaningful.
-- Use "Our commitment" instead of "Why we stay".
-- Technology should "empower", not "disappear".
-- Emphasize augmenting people, not replacing them.
-
-### Working toward
-
-- State goals as commitments, not aspirations.
-- Lead with tangible benefits (money saved, time saved).
-- Be honest about limitations and external factors.
-- Close with a forward-looking commitment to continuous improvement.
-
-### Selling
-
-- Respect founders' legacy and concerns.
-- Explain the process clearly, without hedging.
-- Emphasize preservation of value.
-- Use phrases that build confidence in the transition.
-
-### Team
-
-- Focus on relevant experience and achievements.
-- Connect individual expertise to the company mission.
-- Keep bios concise but substantive.
-- Avoid unnecessary qualifiers like "consultant who".
+- **Owners and principals:** respectful of what they built, specific about
+  process, timing, and terms, and clear that confidentiality starts at the
+  first call. Make "not yet" an acceptable answer.
+- **Boards and residents:** goals, the reasoning behind each, and its limits.
+  Lead with money or time saved; state what we cannot promise.
+- **Team page:** relevant experience in qualitative terms unless a figure is
+  cleared for publication. No former employers named.
 
 ## Final checklist
 
@@ -210,12 +90,11 @@ Before publishing any copy, verify:
 
 - [ ] No em dashes
 - [ ] Serial comma in every list of three or more
-- [ ] "We" used consistently for company actions
-- [ ] Readers addressed directly as "you"
-- [ ] No AI-style hedging or defensive language
-- [ ] Clear, specific value statements instead of vague promises
-- [ ] Natural sentence rhythm and varied structure
-- [ ] Professional but approachable tone
-- [ ] Forward-looking commitment language
-- [ ] Honest about limitations where they apply
-- [ ] No clichés or overused phrases
+- [ ] "We" for the company, "you" for the reader
+- [ ] No comparison with funds, private equity, competitors, or other HOAs
+- [ ] Resident services and software described as goals or in development
+- [ ] Nothing implies Wameir has completed an acquisition
+- [ ] No promised tax, insurance, or monitoring result
+- [ ] Optional services described as optional, for enrolled homes
+- [ ] Short enough to read comfortably on a phone
+- [ ] No `[FILL: …]` placeholders (`npm run check:fills`)

@@ -9,7 +9,7 @@ import { WeirMark } from "./WeirLattice";
 // audience. "For communities" is the cluster's one name on every surface.
 const LINKS = [
   { href: "/", label: "Home" },
-  { href: "/selling", label: "Selling" },
+  { href: "/owners", label: "For owners" },
   { href: "/approach", label: "Approach" },
   { href: "/team", label: "Team" },
   { href: "/faq", label: "FAQ" },
@@ -78,7 +78,7 @@ export default function Nav() {
               beside it; a second button with a near-identical label went to a
               different page. */}
           <div className="nav__cta">
-            <Link className="btn btn--gold" href="/selling" data-cta="sell" data-cta-location="nav">
+            <Link className="btn btn--gold" href="/owners" data-cta="sell" data-cta-location="nav">
               Sell your company
             </Link>
           </div>

@@ -16,8 +16,8 @@ export async function verifyTurnstile(
 ): Promise<TurnstileResult> {
   const secret = process.env.TURNSTILE_SECRET_KEY;
 
-  // When no secret is set (e.g. local dev before provisioning), skip the check.
-  // Production must always have the secret — the ContactForm shows a note otherwise.
+  // When no secret is set (e.g. local dev before provisioning), report it; the
+  // API route skips the check in dev and refuses the submission in production.
   if (!secret) return { status: "unconfigured" };
   if (!token) return { status: "failed" };
 

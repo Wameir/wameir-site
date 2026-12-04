@@ -4,8 +4,9 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import MotionObserver from "@/components/MotionObserver";
 import JsonLd from "@/components/JsonLd";
-import { CONTACT_EMAIL, LOCATION } from "@/lib/content";
+import { CONTACT_EMAIL, LINKEDIN_URL } from "@/lib/content";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { TEAM } from "@/lib/team";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 import "./globals.css";
@@ -32,19 +33,43 @@ const inter = Inter({
 });
 
 /*
- * Organization structured data. Only facts already public on the site: the
- * legal entity, phone and LinkedIn placeholders in lib/content stay out until
- * they're real, rather than being published empty or guessed.
+ * Organization structured data. Only facts already public on the site. The
+ * legal entity and phone placeholders in lib/content stay out until they're
+ * real, and the company LinkedIn link appears once LINKEDIN_URL is filled in.
+ * No foundingDate while the entity is undecided. Founders mirror the Person
+ * data on /team.
  */
 const ORGANIZATION = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: SITE_NAME,
   url: SITE_URL,
-  logo: `${SITE_URL}/apple-touch-icon.png`,
+  logo: {
+    "@type": "ImageObject",
+    url: `${SITE_URL}/apple-touch-icon.png`,
+    width: 180,
+    height: 180,
+  },
   description: SITE_DESCRIPTION,
   email: CONTACT_EMAIL,
-  areaServed: LOCATION,
+  contactPoint: {
+    "@type": "ContactPoint",
+    email: CONTACT_EMAIL,
+    contactType: "general inquiries",
+    areaServed: "US",
+  },
+  areaServed: {
+    "@type": "City",
+    name: "Houston",
+    containedInPlace: { "@type": "State", name: "Texas" },
+  },
+  founder: TEAM.filter((m) => m.kind === "Co-founder").map((m) => ({
+    "@type": "Person",
+    name: m.name,
+    jobTitle: m.role,
+    ...(m.linkedin ? { sameAs: [m.linkedin] } : {}),
+  })),
+  ...(LINKEDIN_URL ? { sameAs: [LINKEDIN_URL] } : {}),
 };
 
 export const metadata: Metadata = {
@@ -71,7 +96,10 @@ export const metadata: Metadata = {
     images: ["/og.png"],
   },
   icons: {
-    icon: "/icon.svg",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
     apple: "/apple-touch-icon.png",
   },
 };

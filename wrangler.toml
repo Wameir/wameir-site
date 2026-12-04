@@ -13,7 +13,11 @@ compatibility_flags = ["nodejs_compat"]
 directory = ".open-next/assets"
 binding = "ASSETS"
 
-# Public (non-secret) var. The Turnstile SITE key is safe to expose to the browser;
-# the SECRET key must be set as a secret, never here.
+# Public (non-secret) vars. The Turnstile SITE key is safe to expose to the browser;
+# the SECRET key must be set as a secret, never here. The GA4 measurement ID is
+# public too. NEXT_PUBLIC_* values are inlined at BUILD time, so these runtime vars
+# don't reach the client on their own: set the same values as Workers Builds
+# build variables.
 [vars]
+NEXT_PUBLIC_GA_ID = "G-E3ZM22EY92"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""

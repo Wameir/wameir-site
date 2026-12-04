@@ -20,14 +20,15 @@ export default function NotFound() {
         </p>
         <div
           style={{ display: "flex", gap: 14, flexWrap: "wrap", marginTop: 32 }}
+          data-cta-location="404"
         >
-          <Link className="btn btn--gold" href="/">
+          <Link className="btn btn--gold" href="/" data-cta="home">
             Back home
           </Link>
-          <Link className="btn btn--line-light" href="/selling">
+          <Link className="btn btn--line-light" href="/selling" data-cta="sell">
             Thinking about selling?
           </Link>
-          <Link className="btn btn--line-light" href="/#contact">
+          <Link className="btn btn--line-light" href="/#contact" data-cta="contact">
             Talk to us
           </Link>
         </div>

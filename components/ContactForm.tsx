@@ -22,7 +22,7 @@ const SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
  * Contact form (§5A). Posts to the edge API route /api/contact.
  * - Honeypot field ("company_url") — hidden from humans, silently drops bots.
  * - Cloudflare Turnstile injects a `cf-turnstile-response` token into the form.
- * - On any failure we surface the hello@wameir.com mailto so no enquiry is lost.
+ * - On any failure we surface the leadership@wameir.com mailto so no enquiry is lost.
  * The page is readable without JS; this form's submit needs JS + Turnstile, and
  * the mailto is always shown alongside as the graceful fallback.
  */

@@ -55,7 +55,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               <strong>Contact form.</strong> If you use the form on our website, we
-              collect your name, email address, the type of enquiry you choose (business
+              collect your name, email address, the type of inquiry you choose (firm
               owner, board member, resident or other), your message, and, if you choose
               to give them, your company name and phone number. We use this only to
               respond to you.

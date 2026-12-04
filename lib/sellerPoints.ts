@@ -1,6 +1,6 @@
 /*
- * "What you can count on" (§5.2): the single source for the /selling cards and
- * the home seller tiles, each paired with its graded photo.
+ * "What you can count on" (§5.2): the home seller tiles, each paired with its
+ * graded photo. The photos are also reused on /owners.
  */
 export type SellerPoint = {
   heading: string;
@@ -11,8 +11,8 @@ export type SellerPoint = {
 
 export const SELLER_POINTS: SellerPoint[] = [
   {
-    heading: "Owners who stay",
-    body: "We invest our own money and keep the companies we buy.",
+    heading: "Long-term ownership",
+    body: "We invest our own capital, and our model is to hold the firms we acquire.",
     base: "/img/seller-longterm",
     alt: "A home lit at dusk in a quiet neighborhood",
   },

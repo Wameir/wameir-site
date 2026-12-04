@@ -31,14 +31,14 @@ export const GROUPS: Group[] = [
       {
         title: "Lower property taxes",
         icon: "taxes",
-        goal: "We will protest every home's assessment annually to ensure you pay a fair tax bill.",
+        goal: "We will protest the assessment for every enrolled residence annually to ensure a fair tax bill.",
         why: [
           "Any homeowner can protest their own property assessment, but almost none do: for one household, the effort rarely feels worth an uncertain result. At community scale that friction disappears, because the same appeal is prepared once and filed the same way for every home.",
         ],
         limit:
-          "While we cannot guarantee specific reduction amounts, our commitment is to file appeals for every home that wants them. The value is in doing the work that homeowners typically skip.",
+          "While we cannot guarantee specific reduction amounts, our commitment is to file appeals for every enrolled home. The value is in doing the work that homeowners typically skip.",
         toward:
-          "This is a refund you would rarely chase on your own, but we handle it for the entire community.",
+          "This is a refund you would rarely chase on your own, and we will handle it for every enrolled home.",
         link: { href: "/lower-taxes" },
       },
       {
@@ -111,7 +111,7 @@ export const GROUPS: Group[] = [
           "Slow service is usually a capacity problem. A small team is buried in routine requests, so the important ones wait. The fix is to take the routine work off their plate. When common requests like a gate code, a balance or a status update are handled automatically, the team can spend its time on the things that need judgment, and responsiveness stops depending on whether someone happens to have a free hour.",
         ],
         toward:
-          "We use automated systems to handle routine inquiries instantly, ensuring that our team is always available for issues that require human judgment and care.",
+          "We will use automated systems to handle routine inquiries instantly, so our team is available for issues that require human judgment and care.",
       },
       {
         title: "A bill you can read",

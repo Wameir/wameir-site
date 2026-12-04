@@ -692,8 +692,14 @@ main p { max-width: var(--measure); }
 .card__media { display: block; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
 .card__media-img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .card__body { padding: 24px 28px 30px; }
+/* /owners: the two paths, each card ending on its action. Their titles are h2
+   (the page's first level under the h1), styled like the card h3s. */
+.points--two { grid-template-columns: repeat(2, 1fr); }
+.card__body h2 { font-family: var(--font-display); font-size: 1.3rem; font-weight: 500; color: var(--navy); }
+.card__body .btn { margin-top: 22px; }
+.split__subhead { font-family: var(--font-display); font-size: 1.25rem; font-weight: 500; color: var(--navy); margin: 28px 0 10px; }
 @media (max-width: 880px) {
-  .points { grid-template-columns: 1fr; gap: 28px; }
+  .points, .points--two { grid-template-columns: 1fr; gap: 28px; }
 }
 
 /* ---- Icon cards trio ("why founders choose Wameir", §5.2) ---- */
@@ -877,6 +883,7 @@ main p { max-width: var(--measure); }
   background: rgba(255, 255, 255, 0.08);
 }
 .form__field textarea { resize: vertical; }
+.form__hint { display: block; font-size: 0.8125rem; color: var(--cream-70); margin-top: 6px; }
 
 /* Honeypot — hidden from humans and assistive tech but present in the DOM. */
 .form__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
@@ -1310,6 +1317,7 @@ main p { max-width: var(--measure); }
 
 /* ---- "Being straight with you": the honest-limits band ---- */
 .limits { padding-block: 56px 72px; }
+.cost-note { padding-block: 48px 56px; }
 .limits .eyebrow { display: block; margin-bottom: 16px; }
 .limits__title { margin-bottom: 12px; font-size: 1.15rem; font-weight: 600; color: #fff; }
 .limits__body {
@@ -1345,7 +1353,7 @@ main p { max-width: var(--measure); }
    ambient loops sit in the Motion layer, behind prefers-reduced-motion.
    ========================================================================= */
 
-/* ---- Seller process, in detail (/selling #how-it-works) ---- */
+/* ---- Seller process, in detail (/owners #how-it-works) ---- */
 /* Overview strip: stage names joined by a gold rule. Hidden on phones, where
    the stages themselves read straight down. */
 .sp-strip {

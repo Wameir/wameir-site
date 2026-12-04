@@ -16,9 +16,10 @@ export const LOCATION = "Greater Houston, Texas";
  * values degrade gracefully rather than publishing a guessed or dead link.
  */
 
-// TODO(owner): founder scheduling link (Calendly / Cal.com). While empty, the
-// call buttons open an email with a call-request subject and read "Request a call".
-export const SCHEDULING_URL: string = "";
+// Founder scheduling link: the Microsoft Bookings page for the 20-minute call.
+// If emptied, the call buttons fall back to an email with a call-request subject
+// and read "Request a call".
+export const SCHEDULING_URL: string = "https://bookings.cloud.microsoft/book/Booking@wameir.com/";
 
 // TODO(owner): company LinkedIn page URL. Hidden in the footer while empty.
 export const LINKEDIN_URL: string = "";
@@ -28,8 +29,12 @@ export const LINKEDIN_URL: string = "";
 export const LEGAL_ENTITY: string = "";
 
 // TODO(owner): public phone number, display format (e.g. "(713) 555-0100").
-// Hidden in the footer while empty.
+// Hidden in the footer, the contact form and /owners while empty.
 export const PHONE: string = "";
+
+// TODO(owner): Houston business mailing address, one line. Hidden on /owners
+// while empty. Never a home address.
+export const MAILING_ADDRESS: string = "";
 
 export const COPYRIGHT = `© 2026 ${LEGAL_ENTITY || "Wameir"}.`;
 
@@ -39,7 +44,7 @@ export const COPYRIGHT = `© 2026 ${LEGAL_ENTITY || "Wameir"}.`;
  * button opens an email and says so; paste a scheduler URL and both change.
  */
 export function callLabel(): string {
-  return SCHEDULING_URL ? "Book a 20-minute call" : "Request a call";
+  return SCHEDULING_URL ? "Schedule a 20-Minute Call" : "Request a call";
 }
 
 /** Where the founder call CTAs point: the scheduler, or a mailto fallback. */

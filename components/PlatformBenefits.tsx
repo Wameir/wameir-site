@@ -2,28 +2,27 @@ import Section from "./Section";
 import VisionIntro from "./VisionIntro";
 
 /*
- * The technology behind it (/approach). Three layers of one system: how people
+ * The technology in development (/approach). Three layers of one system: how people
  * reach us, what we build, and the record underneath. They are layers, not
  * steps, so they sit side by side as three cards of one style on one ground,
  * with no connector suggesting a sequence (audit v5, E-4). No product names,
- * and nothing is singled out: each card says what it does for the community.
+ * and nothing is singled out: each card says what it will do for the community.
+ * Future tense throughout: none of it runs for any community yet.
  */
 
 const REACH = ["Resident portal", "Phone", "Email", "Text"];
 const RECORD = ["Dues", "Requests", "Documents", "Statements"];
 
-const BUILD: { lead: string; body: string }[] = [
+const BUILD: { lead: string; body?: string }[] = [
   {
-    lead: "It knows your rules.",
-    body: "Every answer comes from your community's own documents, and there's a record of what was said.",
+    lead: "Systems in development will know your rules.",
+    body: "Every answer will come from your community's own documents, with a record of what was said.",
   },
   {
-    lead: "It handles the paperwork.",
-    body: "Routine requests, forms and follow-ups run on their own, so your local team's day is spent on people.",
+    lead: "Systems in development will automate routine administrative tasks and handle the paperwork.",
   },
   {
-    lead: "It keeps everything in one place.",
-    body: "Nothing is lost between a call, an email and a person.",
+    lead: "Development roadmap: future systems will keep everything in one place.",
   },
 ];
 
@@ -42,10 +41,10 @@ export default function PlatformBenefits() {
     <Section bg="paper" className="pf-sec">
       <div className="wrap">
         <VisionIntro
-          eyebrow="The technology behind it"
-          lede="The software stays in the background. Here's what each piece does for the people who live and work in your community."
+          eyebrow="In development"
+          lede="The software will operate in the background. Below is what each component will do for residents, boards, and staff. None of it is in operation for any community yet."
         >
-          What runs underneath.
+          The technology we are building.
         </VisionIntro>
 
         <div className="platform">
@@ -53,17 +52,18 @@ export default function PlatformBenefits() {
             <h3>How you reach us</h3>
             <Chips items={REACH} />
             <p>
-              Routine questions are answered automatically, by phone or email, any hour.
-              Anything else goes to a person.
+              Routine questions will be answered automatically, by phone or email, at
+              any hour. All other matters will go to a staff member.
             </p>
           </article>
 
           <article className="card pf-card">
-            <h3>What we build ourselves</h3>
+            <h3>Built in-house</h3>
             <ul className="pf-build">
               {BUILD.map((b) => (
                 <li key={b.lead}>
-                  <strong>{b.lead}</strong> {b.body}
+                  <strong>{b.lead}</strong>
+                  {b.body && <> {b.body}</>}
                 </li>
               ))}
             </ul>
@@ -71,9 +71,9 @@ export default function PlatformBenefits() {
 
           <article className="card pf-card">
             <h3>The day-to-day, kept straight</h3>
-            <p>Your dues, requests and documents, accurate and in order.</p>
+            <p>Dues, requests, and documents, kept accurate and current.</p>
             <Chips items={RECORD} />
-            <p>Runs on standard association accounting and payment systems.</p>
+            <p>Built on standard association accounting and payment systems.</p>
           </article>
         </div>
 

@@ -14,7 +14,7 @@ import { WeirWatermark } from "@/components/WeirLattice";
 
 export const metadata: Metadata = pageMetadata({
   path: "/working-toward",
-  title: "For Communities: What We're Working Toward",
+  title: "For Communities: Our Goals",
   description:
     "The reasoning behind each goal Wameir is working toward for its communities: mechanisms we can explain plainly, described as goals, not services running today.",
 });

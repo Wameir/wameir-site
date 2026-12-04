@@ -18,7 +18,7 @@ export default function DualCTA({
       className={className}
       style={{ display: "flex", gap: "14px", flexWrap: "wrap" }}
     >
-      <Button href="/selling#how-it-works" variant="gold" arrow cta="how-sale-works" ctaLocation="hero">
+      <Button href="/owners#how-it-works" variant="gold" arrow cta="how-sale-works" ctaLocation="hero">
         See how a sale works
       </Button>
       <Button
@@ -28,7 +28,7 @@ export default function DualCTA({
         cta="residents"
         ctaLocation="hero"
       >
-        What we&apos;re building for residents
+        Our Goals for Communities
       </Button>
     </div>
   );

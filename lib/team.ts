@@ -35,7 +35,7 @@ export const TEAM: TeamMember[] = [
     kind: "Co-founder",
     role: "Co-Founder, Finance & Growth",
     paras: [
-      "Mitch scaled one of the fastest-growing HOA management platforms in the country. He has led acquisitions from initial modeling through diligence and closing, and served as interim CFO for a multi-market construction and HOA management company.",
+      "Mitch previously drove the expansion of an HOA management platform. He has led acquisitions from initial financial modeling through diligence and closing, and served as interim CFO for a multi-market construction and HOA management firm.",
       "At Wameir, he manages all financial matters: valuations, transaction closings, and reporting to our team members.",
     ],
     linkedin: "https://www.linkedin.com/in/mitchell-r-maurer-8826a357/",
@@ -62,7 +62,7 @@ export const TEAM: TeamMember[] = [
     role: "Strategic Advisor",
     paras: [
       "Bob is a senior finance executive with over 25 years of experience in finance and operations across publicly-traded and privately-held corporations in the service, manufacturing, and nonprofit sectors.",
-      "He has served as CFO for multiple HOA management companies and non-profits, where he led the acquisition and integration of businesses.",
+      "As a senior finance executive and former CFO for multiple HOA management companies, Bob has directed the acquisition and integration of businesses.",
       "At Wameir, he advises us on acquiring companies while preserving their value.",
     ],
     linkedin: "https://www.linkedin.com/in/bogreen/",

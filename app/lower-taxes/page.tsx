@@ -5,6 +5,7 @@ import LoopGrid, { type LoopStep } from "@/components/LoopGrid";
 import LimitsBand from "@/components/LimitsBand";
 import ContactSection from "@/components/ContactSection";
 import MoreGoals from "@/components/MoreGoals";
+import CostNote from "@/components/CostNote";
 import ScaleFunnelDiagram from "@/components/diagrams/ScaleFunnelDiagram";
 import { WeirWatermark } from "@/components/WeirLattice";
 
@@ -20,7 +21,7 @@ const STEPS: LoopStep[] = [
     n: "01 · Review",
     icon: "doc-search",
     title: "Check every assessment",
-    body: "Each home's assessed value is compared with similar properties nearby, using the same evidence HCAD uses, gathered once for the whole community.",
+    body: "Each enrolled home's assessed value is compared with similar properties nearby, using the same evidence HCAD uses, gathered once for the whole community.",
   },
   {
     n: "02 · File",
@@ -45,12 +46,12 @@ export default function LowerTaxesPage() {
           <span className="eyebrow eyebrow-gold-light">Money back in your pocket</span>
           <h1 className="font-display">
             Lower property taxes,{" "}
-            <span className="accent-italic">done for the whole community.</span>
+            <span className="accent-italic">done for participating properties.</span>
           </h1>
           <p className="lede">
             Every year, some homes in a community are over-assessed, and their owners pay
             the higher bill. Almost any homeowner can protest an assessment, and almost
-            no one does. Our aim is to do it for everyone, at once.
+            no one does. Our aim is to file for every enrolled home at once.
           </p>
         </div>
       </header>
@@ -63,7 +64,7 @@ export default function LowerTaxesPage() {
             closer={
               <>
                 The appeal gets filed{" "}
-                <span className="g">for every home, every year.</span>
+                <span className="g">for every enrolled residence, every year.</span>
               </>
             }
           />
@@ -104,11 +105,16 @@ export default function LowerTaxesPage() {
         Not every appeal succeeds, and no one can promise a specific reduction;
         assessments and outcomes vary from home to home and year to year. What a
         community-wide effort can commit to is that the appeal gets filed,
-        correctly and on time, for every home that wants it. The value is in reliably
+        correctly and on time, for every enrolled home. The value is in reliably
         doing the thing that otherwise doesn&apos;t get done.
       </LimitsBand>
 
       <MoreGoals current="/lower-taxes" />
+
+      <CostNote>
+        Enrollment is optional for every homeowner. Pricing has not been set and will
+        be presented to your board, including any fee to Wameir, before launch.
+      </CostNote>
 
       <ContactSection
         source="/lower-taxes"

@@ -5,6 +5,7 @@ import LoopGrid, { type LoopStep } from "@/components/LoopGrid";
 import LimitsBand from "@/components/LimitsBand";
 import ContactSection from "@/components/ContactSection";
 import MoreGoals from "@/components/MoreGoals";
+import CostNote from "@/components/CostNote";
 import { goalLink } from "@/lib/goals";
 import RiskPricingDiagram from "@/components/diagrams/RiskPricingDiagram";
 import { WeirWatermark } from "@/components/WeirLattice";
@@ -109,6 +110,12 @@ export default function LowerInsurancePage() {
       </LimitsBand>
 
       <MoreGoals current="/lower-insurance" />
+
+      <CostNote>
+        Participation is optional, and homeowners may keep their current insurer.
+        Pricing has not been set and will be presented to your board, including any
+        compensation Wameir would receive, before launch.
+      </CostNote>
 
       <ContactSection
         source="/lower-insurance"

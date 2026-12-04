@@ -26,7 +26,7 @@ const INVEST: { icon: IconName; title: string; line: string }[] = [
   {
     icon: "technology",
     title: "Technology that empowers",
-    line: "We use software to make an association faster to deal with and easier to understand for residents, boards, and the managers running day-to-day operations. Technology should augment what people do, not replace them.",
+    line: "We will use software to make an association faster to deal with and easier to understand for residents, boards, and the managers running day-to-day operations. Technology should augment what people do, not replace them.",
   },
   {
     icon: "long-term",
@@ -46,8 +46,8 @@ export default function ApproachPage() {
             We run what we buy, and we plan to keep it.
           </h1>
           <p className="lede">
-            We buy established HOA management companies around Houston, then run
-            them ourselves.
+            We acquire established HOA management companies around Houston to run
+            them directly.
           </p>
         </div>
       </header>
@@ -74,8 +74,8 @@ export default function ApproachPage() {
         </div>
       </Section>
 
-      {/* The technology behind it: three layers and what each does for
-          residents, boards and local teams. */}
+      {/* The technology in development: three layers and what each will do
+          for residents, boards and local teams. */}
       <PlatformBenefits />
 
       {/* Where the time goes: the manager's week, today and what we're

@@ -44,8 +44,8 @@ export default function TeamPage() {
           </h1>
           <p className="lede">
             We founded Wameir because we believe community management can be
-            better. The proof is in the work: we invest our own capital, retain
-            local teams, and stay committed.
+            better. We will invest our own capital, retain local teams, and hold
+            for the long term.
           </p>
         </div>
       </header>

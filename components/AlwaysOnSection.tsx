@@ -31,8 +31,8 @@ export default function AlwaysOnSection() {
             </h2>
             <p className="vsec-intro__lede">
               You should not have to wait for office hours to get a simple answer. We
-              handle balance inquiries, gate codes, and rule questions instantly, at
-              any hour. For anything that requires judgment, you get a real person
+              will handle balance inquiries, gate codes, and rule questions instantly,
+              at any hour. For anything that requires judgment, you get a real person
               with full context.
             </p>
             <ul className="icon-list">

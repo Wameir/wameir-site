@@ -56,8 +56,8 @@ export async function POST(req: Request) {
     return json({ error: "Please add your name, a valid email, and a message." }, 400);
   }
 
-  // 3. Launch gate (§12, blocking #1): the form must not store data until the
-  //    privacy notice is live. Flip CONTACT_FORM_ENABLED to "true" only then.
+  // 3. Switch (§12): CONTACT_FORM_ENABLED in wrangler.toml. On for production,
+  //    off for previews, so previews never store or email a lead.
   if (process.env.CONTACT_FORM_ENABLED !== "true") {
     return json(
       { error: "Our form isn't live just yet." },
@@ -74,10 +74,15 @@ export async function POST(req: Request) {
     return json({ error: "Too many attempts. Please try again in a minute." }, 429);
   }
 
-  // 5. Verify Turnstile server-side.
+  // 5. Verify Turnstile server-side. A missing secret only skips the check in
+  //    local dev; a production build without one refuses rather than letting
+  //    every bot through.
   const turnstile = await verifyTurnstile(body.turnstileToken, ip);
   if (turnstile.status === "failed") {
     return json({ error: "Spam check failed. Please try again." }, 400);
+  }
+  if (turnstile.status === "unconfigured" && process.env.NODE_ENV === "production") {
+    return json({ error: "Our form isn't available right now." }, 503);
   }
 
   const lead: Lead = {

@@ -35,8 +35,9 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 Copy `.env.example` → `.env.local` and fill values to exercise the form locally.
-Without a Turnstile secret, the spam check is skipped (dev); without
-`CONTACT_FORM_ENABLED="true"` the API refuses to store leads (launch gate).
+Without a Turnstile secret, the spam check is skipped in dev (a production build
+refuses instead); without `CONTACT_FORM_ENABLED="true"` the API refuses to store
+leads.
 
 ## Build & preview on Cloudflare
 ```bash
@@ -45,15 +46,16 @@ npm run preview    # build + run the Worker locally (wrangler)
 npm run deploy      # build + deploy the Worker to Cloudflare
 ```
 Deploy flow (§11): feature branch → PR → Cloudflare preview build → review against
-the spec → merge to `main` → production. Env vars (DATABASE_URL, RESEND_API_KEY,
-RESEND_FROM, TURNSTILE keys, CONTACT_FORM_ENABLED) are set via `wrangler secret` /
-the Cloudflare dashboard, **scoped separately for preview and production** — never
-in the repo or client bundle (§14). The Turnstile *site* key is public and may be
-set as a plain var.
+the spec → merge to `main` → production. Secrets (DATABASE_URL, RESEND_API_KEY,
+TURNSTILE_SECRET_KEY) are set via `wrangler secret` / the Cloudflare dashboard —
+never in the repo or client bundle (§14). Plain runtime vars (CONTACT_FORM_ENABLED,
+RESEND_FROM) live in `wrangler.toml`, because each deploy replaces the Worker's
+plain vars with that file's. `NEXT_PUBLIC_*` values (Turnstile site key, form
+switch, GA ID) are Workers Builds build variables.
 
 ## Launch gates (do not skip — spec §12/§15)
-- **Privacy notice** must be counsel-reviewed and live at `/privacy` before the form
-  is enabled in production (`CONTACT_FORM_ENABLED="true"`).
+- **Privacy notice** at `/privacy` must describe the live form and list every
+  service that handles its data (Neon, Resend, Cloudflare).
 - Gated content shipped as placeholders: Bob Green bio/photo (consent), seller-FAQ
   legal answers, founder headshots, Houston/community photography, real process
   timeframes. See in-code `TODO(§15 ...)` markers.

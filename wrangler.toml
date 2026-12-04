@@ -1,9 +1,9 @@
 # Cloudflare Worker config for the Wameir site (OpenNext adapter).
 # The app deploys as a Worker with a static-assets binding (not Pages Functions).
-# Secrets (DATABASE_URL, RESEND_API_KEY, RESEND_FROM, TURNSTILE_SECRET_KEY,
-# CONTACT_FORM_ENABLED) are NOT set here — they live only in the Cloudflare
-# dashboard / `wrangler secret`, scoped per environment (§11, §14).
-# For local `npm run preview`, put them in a git-ignored `.dev.vars` file.
+# Secrets (DATABASE_URL, RESEND_API_KEY, TURNSTILE_SECRET_KEY) are NOT set here —
+# they live only in the Cloudflare dashboard / `wrangler secret` (§11, §14), and
+# survive deploys. For local `npm run preview`, put them in a git-ignored
+# `.dev.vars` file.
 name = "wameir-site"
 main = ".open-next/worker.js"
 compatibility_date = "2024-12-30"
@@ -13,12 +13,23 @@ compatibility_flags = ["nodejs_compat"]
 directory = ".open-next/assets"
 binding = "ASSETS"
 
-# Public (non-secret) var. The Turnstile SITE key is safe to expose to the browser;
-# the SECRET key must be set as a secret, never here.
+# Plain (non-secret) runtime vars. Every deploy replaces the Worker's plain vars
+# with exactly these, so anything added in the dashboard as plain text is wiped:
+# keep plain vars here, and never give a dashboard secret one of these names.
+# - CONTACT_FORM_ENABLED: the API's switch for storing and emailing leads. The
+#   form itself only shows when NEXT_PUBLIC_CONTACT_FORM_ENABLED is "true", a
+#   build variable in Workers Builds (Settings → Builds), like the Turnstile
+#   site key: NEXT_PUBLIC_ values are fixed at build time, not read from here.
+# - RESEND_FROM: the sender for lead notifications, on send.wameir.com (the
+#   domain verified in Resend; the root wameir.com is not).
 [vars]
+CONTACT_FORM_ENABLED = "true"
+RESEND_FROM = "Wameir Site <notifications@send.wameir.com>"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""
 
 # Preview branches (Workers Builds runs `wrangler preview`) need their own vars.
-# Same empty site key: the contact form is gated off, so previews touch nothing real.
+# The form API stays off there, so previews never store or email a lead.
 [previews.vars]
+CONTACT_FORM_ENABLED = "false"
+RESEND_FROM = "Wameir Site <notifications@send.wameir.com>"
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""

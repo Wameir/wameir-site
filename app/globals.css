@@ -237,10 +237,9 @@ main p { max-width: var(--measure); }
 /* ------- Motion (§10): the hero entrance is the one on-load moment. Scroll
    reveals + hover/focus responses live in "Motion layer" at the end of this file
    (supersedes the earlier §4A "no per-section slide / no card hover" note). ------- */
-.hero-reveal { opacity: 0; transform: translateY(12px); animation: heroIn 0.5s var(--ease-soft) forwards; }
-.hero-reveal--2 { animation-delay: 0.1s; }
-.hero-reveal--3 { animation-delay: 0.2s; }
-.hero-reveal--4 { animation-delay: 0.3s; }
+.hero-reveal { opacity: 0; transform: translateY(12px); animation: heroIn 0.3s var(--ease-soft) forwards; }
+.hero-reveal--3 { animation-delay: 0.08s; }
+.hero-reveal--4 { animation-delay: 0.16s; }
 @keyframes heroIn { to { opacity: 1; transform: none; } }
 /* Background settles once, barely perceptibly (transform only; no LCP/CLS cost). */
 .hero__bgimg { animation: heroSettle 1.2s var(--ease-soft) both; }

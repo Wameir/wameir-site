@@ -41,7 +41,10 @@ export default function Home() {
           <p className="eyebrow eyebrow-gold-light hero-reveal">
             Greater Houston
           </p>
-          <h1 className="t-hero hero-reveal hero-reveal--2">
+          {/* No reveal on the headline: it's the largest thing in the first
+              view, and hiding it left phones showing a blank hero for about a
+              second. */}
+          <h1 className="t-hero">
             Community management,
             <br />
             <span className="accent-italic">with integrity.</span>

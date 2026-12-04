@@ -12,9 +12,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 /*
- * INTERNAL: the contact FORM stays gated (CONTACT_FORM_ENABLED) separately from
- * this page; flip it only once this notice is confirmed final. Update the
- * effective date below whenever the notice changes. Not legal advice.
+ * INTERNAL: keep the "Contact form" paragraph and the service-provider list in
+ * step with the live form (fields, Neon, Resend). Update the effective date
+ * below whenever the notice changes. No lawyer review (decided 2026-12-04).
  */
 const EFFECTIVE_DATE = "December 4, 2026";
 
@@ -118,6 +118,7 @@ export default function PrivacyPage() {
                 analytics
               </li>
               <li>Neon: database storage for contact-form submissions</li>
+              <li>Resend: delivery of contact-form submissions to our team by email</li>
               <li>Google (Google Analytics): website analytics</li>
             </ul>
             <p>

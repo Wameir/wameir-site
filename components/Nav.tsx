@@ -28,10 +28,13 @@ export default function Nav() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close the mobile menu on route change.
-  useEffect(() => {
+  // Close the mobile menu on route change. Adjusted during render rather than
+  // in an effect, so the closed menu paints with the new page.
+  const [menuPath, setMenuPath] = useState(pathname);
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
     setOpen(false);
-  }, [pathname]);
+  }
 
   return (
     <nav className={`nav${scrolled ? " nav--scrolled" : ""}`} data-open={open}>

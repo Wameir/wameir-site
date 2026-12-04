@@ -17,3 +17,8 @@ binding = "ASSETS"
 # the SECRET key must be set as a secret, never here.
 [vars]
 NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""
+
+# Preview branches (Workers Builds runs `wrangler preview`) need their own vars.
+# Same empty site key: the contact form is gated off, so previews touch nothing real.
+[previews.vars]
+NEXT_PUBLIC_TURNSTILE_SITE_KEY = ""

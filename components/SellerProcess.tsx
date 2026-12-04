@@ -2,7 +2,7 @@ import Section from "./Section";
 import VisionIntro from "./VisionIntro";
 
 /*
- * The selling process, in detail (/selling #how-it-works). Rebuilt from the
+ * The selling process, in detail (/owners #how-it-works). Rebuilt from the
  * standalone visual spec (reference_material/wameir-seller-process-detailed.html)
  * on the site's tokens: one radius, one card depth, the existing label and
  * disclaimer styles. The copy is the spec's, edited to the site's house style
@@ -67,7 +67,7 @@ const STAGES: Stage[] = [
       },
       {
         head: NEEDED,
-        items: ["Just a willingness to talk", "No documents or financials required yet"],
+        items: ["Just a willingness to talk", "No financial data required at this stage."],
       },
     ],
     reassure:
@@ -131,7 +131,7 @@ const STAGES: Stage[] = [
     ],
     extra: [
       "We consider recurring revenue, managed properties, board relationships, contract strength, team stability, and financial clarity when determining the offer.",
-      "How the money usually works: most of the price at closing, the rest paid over the next year or two, so we both have a stake in how the handover goes. You can keep a share if you want one.",
+      "Payment structure: the majority at closing, with the balance paid over one to two years, so both parties are invested in a successful handover.",
     ],
     reassure: "You take the time you need to decide, with no pressure and no deadline.",
     reassureIcon: (
@@ -184,7 +184,7 @@ const STAGES: Stage[] = [
   },
   {
     title: "We stay",
-    lead: "We work hands-on with your team to preserve and grow your legacy for years to come. Your company keeps its name, its people, and its community presence while receiving the investment needed to become stronger over time.",
+    lead: "We work hands-on with your team to preserve and grow your legacy for years to come. The firm's name is agreed with you before closing. Our default is to retain it, as it carries your reputation. Your people and community presence stay in place, with the investment needed to grow stronger over time.",
     icon: (
       <>
         <path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2" />
@@ -205,10 +205,10 @@ const STAGES: Stage[] = [
       },
     ],
     extra: [
-      "You may choose to stay involved, advise, or step away entirely. The remaining payment over one to two years keeps you invested in the community's success regardless of your role.",
+      "The deferred payment over one to two years keeps both parties invested in the community's success, whatever your role.",
     ],
     reassure:
-      "We bought it to run it, so you can feel confident leaving your company in good hands.",
+      "We acquire firms to operate them, so you can be confident your firm is in good hands.",
     reassureIcon: SHIELD,
   },
 ];
@@ -231,7 +231,7 @@ export default function SellerProcess() {
       <div className="wrap">
         <VisionIntro
           eyebrow="The process"
-          lede="Uncertainty makes selling difficult. Here is the complete path: what happens at each stage, what we need from you, how long it takes, and what remains protected. This is our standard for working with every owner."
+          lede="Uncertainty makes selling difficult. Here is the complete path: what happens at each stage, what we need from you, how long it takes, and what remains protected. This is our process with every owner."
         >
           From first contact <span className="g">to closing.</span>
         </VisionIntro>
@@ -293,7 +293,7 @@ export default function SellerProcess() {
 
         <div className="sp-promise">
           <h3>
-            Ready when you are, <span className="g">even if that&apos;s a year out.</span>
+            Ready when you are, <span className="g">even if that is a year out.</span>
           </h3>
         </div>
       </div>

@@ -26,9 +26,19 @@ const FAQS: QA[] = [
     q: "Where does your funding come from?",
     a: (
       <p>
-        We use our own capital and funds from partners who know us well. We are not
-        backed by a fund with a fixed timeline, so we have full control over our
-        decisions.
+        We invest proprietary capital alongside partner investment and bank
+        financing. Decisions rest with our principals, and our model is to hold the
+        firms we acquire for the long term.
+      </p>
+    ),
+  },
+  {
+    q: "Has Wameir completed an acquisition?",
+    a: (
+      <p>
+        Not yet. Your firm may be among our first. Our co-founder Mitch Maurer and
+        advisor Bob Green have led HOA management acquisitions in prior roles, from
+        valuation modeling through post-close integration.
       </p>
     ),
   },
@@ -57,10 +67,9 @@ const FAQS: QA[] = [
     q: "What happens to me after the sale?",
     a: (
       <p>
-        The transition is your choice. Most owners remain through an initial handover
-        period to introduce us to boards and transfer operations at a comfortable
-        pace. Some choose to step away sooner, while others stay involved for several
-        years.
+        The transition is your choice. Founders and principals may remain through a
+        handover period to introduce us to boards, step away sooner, or stay involved
+        for several years.
       </p>
     ),
   },
@@ -78,10 +87,10 @@ const FAQS: QA[] = [
     q: "Will you merge us into something else?",
     a: (
       <p>
-        We integrate shared tools and support only where they benefit your team. Your
-        local identity, company name, and community relationships remain intact when
-        they contribute to the business&apos;s success. Every decision is evaluated
-        based on whether it improves outcomes for residents.
+        We share tools and back-office support where they benefit your team. The
+        firm&apos;s name is agreed with you before closing. Our default is to retain
+        it, as it carries your reputation. Your managers and community relationships
+        remain in place.
       </p>
     ),
   },
@@ -97,7 +106,7 @@ const BOARD_FAQS: QA[] = [
       <p>
         Not yet. Wameir has not acquired its first management company, so these goals
         represent our commitments for the future rather than current services.{" "}
-        <Link href="/working-toward">View all seven goals<Arrow /></Link>
+        <Link href="/working-toward">View All Goals<Arrow /></Link>
       </p>
     ),
   },
@@ -180,7 +189,7 @@ export default function FaqPage() {
               its half is for (F-6). */}
           {[
             {
-              label: "If you own a management company",
+              label: "If you are a founder or principal of a management company",
               intro:
                 "Questions from founders considering a sale",
               items: FAQS,

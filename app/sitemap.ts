@@ -8,11 +8,11 @@ import { SITE_URL } from "@/lib/seo";
  * page missing here falls back to the newest date.
  */
 const LAST_UPDATED: Record<string, string> = {
-  "/": "2026-12-04",
-  "/owners": "2026-12-04",
+  "/": "2026-12-08",
+  "/owners": "2026-12-08",
   "/approach": "2026-12-04",
-  "/team": "2026-12-04",
-  "/faq": "2026-12-04",
+  "/team": "2026-12-08",
+  "/faq": "2026-12-08",
   "/working-toward": "2026-12-04",
   "/lower-taxes": "2026-12-04",
   "/home-monitoring": "2026-12-04",

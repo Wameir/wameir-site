@@ -15,7 +15,7 @@ import { SELLER_POINTS } from "@/lib/sellerPoints";
 // explicitly so it gets a canonical and its own share card like every page.
 export const metadata: Metadata = pageMetadata({
   path: "/",
-  title: "Wameir | Community management, with integrity",
+  title: "Wameir | Neighborly service. Forward-thinking.",
   description: SITE_DESCRIPTION,
   absoluteTitle: true,
 });
@@ -45,9 +45,9 @@ export default function Home() {
               view, and hiding it left phones showing a blank hero for about a
               second. */}
           <h1 className="t-hero">
-            Community management,
+            Neighborly service.
             <br />
-            <span className="accent-italic">with integrity.</span>
+            <span className="accent-italic">Forward-thinking.</span>
           </h1>
           <p className="hero__sub font-display hero-reveal hero-reveal--3">
             We acquire HOA management companies in Greater Houston, and we will

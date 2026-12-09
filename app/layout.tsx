@@ -75,7 +75,7 @@ const ORGANIZATION = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://wameir.com"),
   title: {
-    default: "Wameir | Community management, with integrity",
+    default: "Wameir | Neighborly service. Forward-thinking.",
     template: "%s | Wameir",
   },
   description: SITE_DESCRIPTION,
@@ -85,13 +85,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: "Wameir | Community management, with integrity",
+    title: "Wameir | Neighborly service. Forward-thinking.",
     description: SITE_DESCRIPTION,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Wameir" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wameir | Community management, with integrity",
+    title: "Wameir | Neighborly service. Forward-thinking.",
     description: SITE_DESCRIPTION,
     images: ["/og.png"],
   },

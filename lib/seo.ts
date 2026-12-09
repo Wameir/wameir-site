@@ -11,7 +11,7 @@ export const SITE_URL = "https://wameir.com";
 export const SITE_NAME = "Wameir";
 /** The site description: root default, share cards, Home, Organization data. */
 export const SITE_DESCRIPTION =
-  "Wameir is acquiring HOA management firms in Greater Houston to operate for the long term, with planned investment in their teams, technology, and operations.";
+  "Wameir acquires HOA management companies in Greater Houston using its own capital, trusted investment partners, and traditional bank financing.";
 const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: "Wameir" };
 
 export function pageMetadata({

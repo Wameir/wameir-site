@@ -29,11 +29,13 @@ const og = `
     <polyline points="-60,140 120,380 300,140 480,380 660,140 840,380 1020,140 1260,380"/>
     <polyline points="-60,520 120,280 300,520 480,280 660,520 840,280 1020,520 1260,280"/>
   </g>
-  ${mark(96, 232, 150, GOLD)}
-  <text x="98" y="452" font-family="Georgia, 'Times New Roman', serif" font-size="92"
+  ${mark(96, 196, 150, GOLD)}
+  <text x="98" y="416" font-family="Georgia, 'Times New Roman', serif" font-size="92"
         font-weight="600" letter-spacing="5" fill="#ffffff">WAMEIR</text>
-  <text x="102" y="512" font-family="Arial, Helvetica, sans-serif" font-size="30"
-        fill="${CREAM}">Community management, done right.</text>
+  <text x="102" y="476" font-family="Arial, Helvetica, sans-serif" font-size="30"
+        fill="${CREAM}">Neighborly service. Forward-thinking.</text>
+  <text x="102" y="516" font-family="Arial, Helvetica, sans-serif" font-size="24"
+        fill="${CREAM}">Local people and modern tools, building for the future</text>
   <text x="102" y="556" font-family="Arial, Helvetica, sans-serif" font-size="24"
         fill="${GOLD_LIGHT}">Greater Houston, Texas</text>
 </svg>`;

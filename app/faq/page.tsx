@@ -26,9 +26,9 @@ const FAQS: QA[] = [
     q: "Where does your funding come from?",
     a: (
       <p>
-        We invest proprietary capital alongside partner investment and bank
-        financing. Decisions rest with our principals, and our model is to hold the
-        firms we acquire for the long term.
+        We fund acquisitions using our own capital, trusted investment partners,
+        and traditional bank financing. We operate independently and acquire
+        firms with a long-term hold strategy.
       </p>
     ),
   },

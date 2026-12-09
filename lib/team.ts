@@ -35,8 +35,8 @@ export const TEAM: TeamMember[] = [
     kind: "Co-founder",
     role: "Co-Founder, Finance & Growth",
     paras: [
-      "Mitch previously drove the expansion of an HOA management platform. He has led acquisitions from initial financial modeling through diligence and closing, and served as interim CFO for a multi-market construction and HOA management firm.",
-      "At Wameir, he manages all financial matters: valuations, transaction closings, and reporting to our team members.",
+      "Mitch is a finance executive with a decade of experience across HOA management, construction, real estate, and technology. As interim CFO of a multi-market HOA management and construction company, he guided acquisitions from valuation and diligence through closing and integration. He also secured the bank financing that made them possible.",
+      "At Wameir, Mitch leads each acquisition personally. He knows that selling a company you've built is a significant decision, and he brings the same care and discipline to every conversation, from the first call to the closing table.",
     ],
     linkedin: "https://www.linkedin.com/in/mitchell-r-maurer-8826a357/",
     photoBase: "/img/team-mitch-maurer",

@@ -11,7 +11,7 @@ The voice for all copy on wameir.com. Check new or edited copy against the
 | **Register** | Precise M&A vocabulary (principals, firm, transaction, closing, deferred payment), in plain sentences |
 | **Length** | Brief enough for a phone: short paragraphs, one idea each, no filler |
 | **Perspective** | "We" for the company; "you" when addressing the reader |
-| **Avoid** | Slogans, hype, hedging, AI-sounding patterns, and anything that claims more than is true today |
+| **Avoid** | Slogans other than the approved brand slogan, hype, hedging, AI-sounding patterns, and anything that claims more than is true today |
 
 ## Non-negotiable rules
 
@@ -54,8 +54,9 @@ The voice for all copy on wameir.com. Check new or edited copy against the
 
 | Topic | Use |
 | --- | --- |
-| Funding | "We invest proprietary capital alongside partner investment and bank financing." |
-| Holding period | "Our model is to hold the firms we acquire for the long term." |
+| Funding | "We fund acquisitions using our own capital, trusted investment partners, and traditional bank financing." |
+| Holding period | "We acquire firms with a long-term hold strategy." Short form: "We keep the companies we buy." |
+| Slogan | "Neighborly service. Forward-thinking." Supporting line: "Local people and modern tools, building for the future" |
 | Company name | "The firm's name is agreed with you before closing. Our default is to retain it, as it carries your reputation." |
 | Payment | "The majority at closing, with the balance paid over one to two years, so both parties are invested in a successful handover." |
 | Track record | "Has Wameir completed an acquisition? Not yet." Experience belongs to named people, not to Wameir. |
@@ -66,7 +67,7 @@ The voice for all copy on wameir.com. Check new or edited copy against the
 
 | Avoid | Why |
 | --- | --- |
-| "We use our own money" alone | Incomplete: the financing plan includes partners and banks |
+| "We use our own money" alone | Incomplete where funding is the topic (FAQ, /owners). Short lines may say 'our own capital' when the full line appears on those pages. |
 | "Not backed by a fund", "unlike…" | A comparison, even if implied |
 | "Most owners remain…", "We bought it to run it" | Implies completed deals |
 | "It knows your rules", "Answered automatically" | Present tense for software that isn't running |

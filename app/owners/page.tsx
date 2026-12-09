@@ -153,8 +153,8 @@ export default function OwnersPage() {
             </div>
             <div className="split__body">
               <p>
-                We invest proprietary capital alongside partner investment and bank
-                financing. We will manage every firm we acquire directly. The systems
+                We fund acquisitions using our own capital, trusted investment
+                partners, and traditional bank financing. We will manage every firm we acquire directly. The systems
                 that make your business work remain in place, supported by planned
                 improvements to billing, portals, and reporting.
               </p>

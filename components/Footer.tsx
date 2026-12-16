@@ -6,6 +6,7 @@ import {
   LOCATION,
   COPYRIGHT,
   PHONE,
+  MAILING_ADDRESS,
   LINKEDIN_URL,
 } from "@/lib/content";
 import { GROUPS } from "@/lib/goals";
@@ -64,6 +65,12 @@ export default function Footer() {
               <>
                 <br />
                 <a href={`tel:${PHONE.replace(/[^\d+]/g, "")}`}>{PHONE}</a>
+              </>
+            )}
+            {MAILING_ADDRESS && (
+              <>
+                <br />
+                {MAILING_ADDRESS}
               </>
             )}
             <br />

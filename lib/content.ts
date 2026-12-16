@@ -21,8 +21,8 @@ export const LOCATION = "Greater Houston, Texas";
 // and read "Request a call".
 export const SCHEDULING_URL: string = "https://bookings.cloud.microsoft/book/Booking@wameir.com/";
 
-// TODO(owner): company LinkedIn page URL. Hidden in the footer while empty.
-export const LINKEDIN_URL: string = "";
+// Company LinkedIn page. Linked from the footer and the Organization sameAs.
+export const LINKEDIN_URL: string = "https://www.linkedin.com/company/wameir/";
 
 // TODO(owner): registered legal entity name (e.g. "Wameir … LLC"). While empty
 // the copyright line reads "© 2026 Wameir."
@@ -32,9 +32,19 @@ export const LEGAL_ENTITY: string = "";
 // Hidden in the footer, the contact form and /owners while empty.
 export const PHONE: string = "";
 
-// TODO(owner): Houston business mailing address, one line. Hidden on /owners
-// while empty. Never a home address.
-export const MAILING_ADDRESS: string = "";
+// Business mailing address, in parts for the Organization PostalAddress. Never
+// a home address. MAILING_ADDRESS is built from these, so the one-line form on
+// the page and the structured data can't drift apart.
+export const POSTAL_ADDRESS = {
+  streetAddress: "3050 Post Oak Blvd, Suite 510-W89",
+  addressLocality: "Houston",
+  addressRegion: "TX",
+  postalCode: "77056",
+  addressCountry: "US",
+} as const;
+
+// One line, shown in the footer and on /owners. Hidden in both while empty.
+export const MAILING_ADDRESS: string = `${POSTAL_ADDRESS.streetAddress}, ${POSTAL_ADDRESS.addressLocality}, ${POSTAL_ADDRESS.addressRegion} ${POSTAL_ADDRESS.postalCode}`;
 
 export const COPYRIGHT = `© 2026 ${LEGAL_ENTITY || "Wameir"}.`;
 

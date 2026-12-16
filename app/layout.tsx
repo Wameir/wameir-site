@@ -4,7 +4,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import MotionObserver from "@/components/MotionObserver";
 import JsonLd from "@/components/JsonLd";
-import { CONTACT_EMAIL, LINKEDIN_URL } from "@/lib/content";
+import { CONTACT_EMAIL, LINKEDIN_URL, POSTAL_ADDRESS } from "@/lib/content";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { TEAM } from "@/lib/team";
 import { GoogleAnalytics } from "@next/third-parties/google";
@@ -35,9 +35,9 @@ const inter = Inter({
 /*
  * Organization structured data. Only facts already public on the site. The
  * legal entity and phone placeholders in lib/content stay out until they're
- * real, and the company LinkedIn link appears once LINKEDIN_URL is filled in.
- * No foundingDate while the entity is undecided. Founders mirror the Person
- * data on /team.
+ * real. The mailing address and company LinkedIn page come from lib/content,
+ * the same values the footer shows. No foundingDate while the entity is
+ * undecided. Founders mirror the Person data on /team.
  */
 const ORGANIZATION = {
   "@context": "https://schema.org",
@@ -52,6 +52,7 @@ const ORGANIZATION = {
   },
   description: SITE_DESCRIPTION,
   email: CONTACT_EMAIL,
+  address: { "@type": "PostalAddress", ...POSTAL_ADDRESS },
   contactPoint: {
     "@type": "ContactPoint",
     email: CONTACT_EMAIL,
